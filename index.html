@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Sohab Akter Noyon - Front-End Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+
+    <!-- Mobile Top Bar -->
+    <div class="mobile-topbar">
+        <span class="mobile-logo">SA Noyon</span>
+        <button id="menuButton" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+                <div class="profile-wrap">
+                    <div class="profile-ring">
+                        <img src="images/profile.jpg" class="profile" alt="Sehrish Naseer">
+                    </div>
+                    <h2 class="sidebar-name">SA Noyon</h2>
+                    <p class="sidebar-title">Front-End · React · UI</p>
+                </div>
+
+                <nav>
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <span class="nav-icon">◈</span> Home
+                    </a>
+                    <a href="#about" class="nav-link" data-section="about">
+                        <span class="nav-icon">◈</span> About
+                    </a>
+                    <a href="#skills" class="nav-link" data-section="skills">
+                        <span class="nav-icon">◈</span> Skills
+                    </a>
+                    <a href="#projects" class="nav-link" data-section="projects">
+                        <span class="nav-icon">◈</span> Projects
+                    </a>
+                    <a href="#education" class="nav-link" data-section="education">
+                        <span class="nav-icon">◈</span> Education
+                    </a>
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <span class="nav-icon">◈</span> Contact
+                    </a>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div class="social-links">
+                        <a href="https://github.com/sanoyon211" target="_blank" title="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/sa-noyon" target="_blank" title="LinkedIn">LI</a>
+                        <a href="mailto:sanoyon211@gmail.com" title="Email">EM</a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main id="main">
+            <!-- HOME -->
+            <section id="home">
+                <div class="hero-content">
+                    <div class="hero-tag">Open to work & collaborations</div>
+                    <h1 class="hero-name">Md Sohab<br><span>Akter Noyon</span></h1>
+                    <p class="hero-subtitle">Front-End Developer · React · UI Builder</p>
+                    <p class="hero-desc">I craft fast, responsive, and visually engaging web interfaces — turning ideas into clean, modern user experiences.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn-primary">View Projects</a>
+                        <a href="#contact" class="btn-secondary">Get In Touch</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat"><span>2+</span><small>Projects</small></div>
+                        <div class="stat"><span>3+</span><small>Years Study</small></div>
+                        <div class="stat"><span>5+</span><small>Technologies</small></div>
+                    </div>
+                </div>
+                <div class="hero-decoration">
+                    <div class="deco-circle c1"></div>
+                    <div class="deco-circle c2"></div>
+                    <div class="deco-circle c3"></div>
+                    <div class="floating-badge b1">React.js</div>
+                    <div class="floating-badge b2">Tailwind</div>
+                    <div class="floating-badge b3">JavaScript</div>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about">
+                <div class="section-header">
+                    <span class="section-num">01</span>
+                    <h2>About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-lead">Hello! I'm Noyon — a passionate Front-End Web Developer who loves building beautiful, fast, and user-friendly web experiences.</p>
+                        <p>I specialize in crafting clean, responsive interfaces using modern technologies like React.js, Tailwind CSS, and JavaScript (ES6+). Every project I build reflects my attention to detail, pixel-perfect design, and smooth user interaction.</p>
+                        <p>From component-based architecture with React to responsive layouts with Tailwind, I focus on writing maintainable code that looks great on every device — whether it's a phone, tablet, or desktop.</p>
+                    </div>
+                    <div class="about-cards">
+                        <div class="info-card">
+                            <span class="card-icon">🎓</span>
+                            <div>
+                                <strong>Education</strong>
+                                <p>Diploma in CST, Dinajpur Polytechnic</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <span class="card-icon">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Dinajpur, Bangladesh</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <span class="card-icon">💡</span>
+                            <div>
+                                <strong>Focus</strong>
+                                <p>React.js, Tailwind CSS, JavaScript</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills">
+                <div class="section-header">
+                    <span class="section-num">02</span>
+                    <h2>Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">⟨/⟩</div>
+                        <h3>Core Languages</h3>
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript ES6+</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚛️</div>
+                        <h3>Frameworks & Libraries</h3>
+                        <div class="skill-tags">
+                            <span>React.js</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>UI / Styling</h3>
+                        <div class="skill-tags">
+                            <span>Responsive Design</span>
+                            <span>Flexbox</span>
+                            <span>CSS Grid</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Tools & Workflow</h3>
+                        <div class="skill-tags">
+                            <span>Git & GitHub</span>
+                            <span>VS Code</span>
+                            <span>Netlify</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJECTS -->
+            <section id="projects">
+                <div class="section-header">
+                    <span class="section-num">03</span>
+                    <h2>Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon">🏠</div>
+                            <div class="project-links">
+                                <a href="https://github.com/sanoyon211/warmhut.git" target="_blank" class="proj-link" title="GitHub">⌥</a>
+                                <a href="https://warmhut.netlify.app/" target="_blank" class="proj-link" title="Live Demo">↗</a>
+                            </div>
+                        </div>
+                        <h3>WarmHut</h3>
+                        <p>A modern, fully responsive real estate / rental website built with React.js and Tailwind CSS — featuring clean UI, smooth navigation, and component-based architecture.</p>
+                        <ul class="project-points">
+                            <li>Built with React.js component architecture</li>
+                            <li>Styled with Tailwind CSS for rapid, responsive design</li>
+                            <li>Smooth UI interactions with JavaScript</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Tailwind CSS</span>
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon">🚚</div>
+                            <div class="project-links">
+                                <a href="https://github.com/sanoyon211/Swift_express.git" target="_blank" class="proj-link" title="GitHub">⌥</a>
+                                <a href="https://swift-express-cargo.netlify.app/" target="_blank" class="proj-link" title="Live Demo">↗</a>
+                            </div>
+                        </div>
+                        <h3>Swift Express Cargo</h3>
+                        <p>A professional cargo & logistics service website with a bold, clean design — fully responsive with modern layout and interactive elements.</p>
+                        <ul class="project-points">
+                            <li>Responsive layout for all screen sizes</li>
+                            <li>Tailwind CSS utility-first styling</li>
+                            <li>Pure JavaScript for interactive elements</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>Tailwind CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education">
+                <div class="section-header">
+                    <span class="section-num">04</span>
+                    <h2>Education</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="education-timeline">
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-content">
+                            <span class="edu-year">2021 – 2025</span>
+                            <h3>Dinajpur Polytechnic Institute</h3>
+                            <p>Diploma in Computer Science & Technology (CST) — Session 2021-2022</p>
+                        </div>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-content">
+                            <span class="edu-year">SSC</span>
+                            <h3>Setabgonj Ideal Academy</h3>
+                            <p>Secondary School Certificate (SSC) — Science</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact">
+                <div class="section-header">
+                    <span class="section-num">05</span>
+                    <h2>Contact</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-wrap">
+                    <p class="contact-intro">I'm open to freelance projects, collaborations, and full-time opportunities. Let's build something great together!</p>
+                    <div class="contact-grid">
+                        <a href="https://www.linkedin.com/in/sa-noyon" target="_blank" class="contact-card">
+                            <span class="contact-icon">in</span>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <p>sa-noyon</p>
+                            </div>
+                        </a>
+                        <a href="https://github.com/sanoyon211" target="_blank" class="contact-card">
+                            <span class="contact-icon">GH</span>
+                            <div>
+                                <strong>GitHub</strong>
+                                <p>sanoyon211</p>
+                            </div>
+                        </a>
+                        <a href="mailto:sanoyon211@gmail.com" class="contact-card">
+                            <span class="contact-icon">@</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>sanoyon211@gmail.com</p>
+                            </div>
+                        </a>
+                        <div class="contact-card no-link">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+880 1715825331</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Message Box -->
+                    <div class="message-box">
+                        <h3 class="message-box-title">✉️ Send Me a Message</h3>
+                        <div class="message-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="msg-name">Your Name</label>
+                                    <input type="text" id="msg-name" placeholder="Md. Rahim" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="msg-email">Your Email</label>
+                                    <input type="email" id="msg-email" placeholder="example@gmail.com" />
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="msg-subject">Subject</label>
+                                <input type="text" id="msg-subject" placeholder="Project collaboration, freelance work..." />
+                            </div>
+                            <div class="form-group">
+                                <label for="msg-body">Message</label>
+                                <textarea id="msg-body" rows="5" placeholder="Hi Noyon, I'd like to discuss..."></textarea>
+                            </div>
+                            <button class="btn-send" id="sendBtn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-icon">→</span>
+                            </button>
+                            <div class="form-success" id="formSuccess">
+                                ✅ Message sent! I'll get back to you soon.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <p>© 2025 Md Sohab Akter Noyon · Built with ❤️ and lots of React</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
