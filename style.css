@@ -131,6 +131,12 @@ body {
     overflow-x: hidden;
     transition: var(--transition);
     z-index: 600;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.sidebar::-webkit-scrollbar {
+    display: none;
 }
 
 .sidebar-inner {
@@ -400,6 +406,7 @@ section:not(#home) {
     text-transform: uppercase;
     font-weight: 500;
     margin-bottom: 20px;
+    height: 20px;
 }
 
 .hero-desc {

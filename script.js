@@ -51,24 +51,38 @@ navLinks.forEach(link => {
 });
 
 // Active section highlight on scroll
-const observer = new IntersectionObserver(
-  entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const id = entry.target.id;
-        navLinks.forEach(link => {
-          link.classList.remove('active');
-          if (link.getAttribute('data-section') === id) {
-            link.classList.add('active');
-          }
-        });
-      }
-    });
-  },
-  { threshold: 0.35, rootMargin: '-10% 0px -50% 0px' },
-);
+function updateActiveNav() {
+  const scrollY = window.scrollY;
+  const offset = window.innerWidth <= 768 ? 80 : 60;
 
-sections.forEach(section => observer.observe(section));
+  let currentSection = '';
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - offset;
+    const sectionBottom = sectionTop + section.offsetHeight;
+    if (scrollY >= sectionTop && scrollY < sectionBottom) {
+      currentSection = section.id;
+    }
+  });
+
+  // Fallback: শেষ section এর পরে গেলে সেটাকেই active রাখো
+  if (!currentSection && sections.length > 0) {
+    const last = sections[sections.length - 1];
+    if (scrollY >= last.offsetTop - offset) {
+      currentSection = last.id;
+    }
+  }
+
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('data-section') === currentSection) {
+      link.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+updateActiveNav(); // পেজ লোড হলে সাথে সাথে চেক করো
 
 // ===========================
 // SCROLL REVEAL ANIMATIONS
