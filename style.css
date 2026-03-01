@@ -674,76 +674,130 @@ section:not(#home) {
     background: var(--card-bg);
     border: 1px solid var(--card-border);
     border-radius: var(--radius);
-    padding: 30px;
+    overflow: hidden;
     transition: var(--transition);
     display: flex;
     flex-direction: column;
-    gap: 14px;
 }
 
 .project-card:hover {
-    border-color: rgba(0,212,170,0.3);
-    transform: translateY(-4px);
-    box-shadow: var(--glow);
+    border-color: rgba(0,212,170,0.35);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3), var(--glow);
 }
 
-.project-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+/* Project Preview Image Area */
+.project-preview {
+    width: 100%;
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    background: var(--bg2);
 }
 
-.project-icon { font-size: 32px; }
-
-.project-links {
-    display: flex;
-    gap: 8px;
+.project-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
 }
 
-.proj-link {
+.project-card:hover .project-preview img {
+    transform: scale(1.05);
+}
+
+/* Placeholder when no image */
+.preview-placeholder {
+    width: 100%;
+    height: 100%;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 34px;
-    height: 34px;
-    background: var(--card-bg);
-    border: 1px solid var(--card-border);
-    border-radius: 8px;
-    color: var(--text-muted);
-    text-decoration: none;
+    gap: 8px;
+    background: linear-gradient(135deg, #0f1e33 0%, #0a1628 50%, #0d1f2d 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.preview-placeholder::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(0,212,170,0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 30%, rgba(0,153,255,0.1) 0%, transparent 50%);
+}
+
+.preview-placeholder.swift::before {
+    background:
+        radial-gradient(circle at 20% 50%, rgba(0,153,255,0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 30%, rgba(124,58,237,0.1) 0%, transparent 50%);
+}
+
+/* Animated grid lines */
+.preview-placeholder::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(0,212,170,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,212,170,0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+.preview-placeholder.swift::after {
+    background-image: 
+        linear-gradient(rgba(0,153,255,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,153,255,0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+.preview-icon {
+    font-size: 40px;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 0 12px rgba(0,212,170,0.4));
+}
+
+.preview-label {
+    font-family: 'Playfair Display', serif;
     font-size: 18px;
-    transition: var(--transition);
-}
-
-.proj-link[title="GitHub"] {
-    font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.5px;
-    color: var(--text-muted);
+    color: #fff;
+    position: relative;
+    z-index: 1;
 }
 
-.proj-link[title="GitHub"]::after {
-    content: 'GH';
+.preview-url {
     font-size: 11px;
-    font-weight: 800;
-}
-
-.proj-link[title="GitHub"] { font-size: 0; }
-
-.proj-link:hover {
-    border-color: var(--accent);
     color: var(--accent);
+    position: relative;
+    z-index: 1;
+    letter-spacing: 0.5px;
 }
 
-.project-card h3 {
+
+
+/* Project Body */
+.project-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.project-body h3 {
     font-family: 'Playfair Display', serif;
     font-size: 20px;
     font-weight: 700;
     color: #fff;
 }
 
-.project-card > p {
-    font-size: 14px;
+.project-body > p {
+    font-size: 13.5px;
     color: var(--text-muted);
     line-height: 1.7;
 }
@@ -752,7 +806,7 @@ section:not(#home) {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 5px;
 }
 
 .project-points li {
@@ -774,8 +828,7 @@ section:not(#home) {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin-top: auto;
-    padding-top: 10px;
+    padding-top: 8px;
     border-top: 1px solid var(--card-border);
 }
 
@@ -789,6 +842,53 @@ section:not(#home) {
     border-radius: 50px;
     letter-spacing: 0.5px;
 }
+
+/* Project Buttons */
+.project-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.btn-live, .btn-github {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: var(--transition);
+    letter-spacing: 0.3px;
+    flex: 1;
+    justify-content: center;
+}
+
+.btn-live {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: var(--bg);
+    box-shadow: 0 4px 15px rgba(0,212,170,0.25);
+}
+
+.btn-live:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,212,170,0.4);
+}
+
+.btn-github {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    color: var(--text-muted);
+}
+
+.btn-github:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+    background: rgba(0,212,170,0.05);
+}
+
 
 /* ===========================
    EDUCATION
